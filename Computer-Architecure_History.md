@@ -3,8 +3,8 @@
 
 *Performance Observation*
 * ENIAC was to be 1000 times faster than the Harvard Mark-I
-*IBM Stretch (7030) was to be 100 times faster than the fastest computer then in existence.
-*The original measure of performance was the time required to perform an individual operation, such as addition.
+* IBM Stretch (7030) was to be 100 times faster than the fastest computer then in existence.
+* The original measure of performance was the time required to perform an individual operation, such as addition.
 
 What is Average instruction execution time?
 
@@ -16,7 +16,7 @@ instruction execution time, then, it was only a small step to MIPS.
 MIPS had the virtue of being easy to understand; hence, it grew in
 popularity.
 
-**THE QUEST FOR AN AVERAGE PROGRAM **
+**THE QUEST FOR AN AVERAGE PROGRAM**
 
 As processors were becoming more sophisticated and relied on
 memory hierarchies and pipelining, a single execution time for each instruction no longer existed; neither execution time nor MIPS, therefore, could be calculated from the instruction mix and the manual.
@@ -44,10 +44,10 @@ instruction execution time, then, it was only a small step to MIPS.
 MIPS had the virtue of being easy to understand; hence, it grew in
 popularity.
 
-**THE QUEST FOR AN AVERAGE PROGRAM **
+**THE QUEST FOR AN AVERAGE PROGRAM**
 
-As processors were becoming more sophisticated and relied on
-memory hierarchies and pipelining, a single execution time for each instruction no longer existed; neither execution time nor MIPS, therefore, could be calculated from the instruction mix and the manual.
+As processors were becoming more sophisticated and relied onmemory hierarchies and pipelining, a single execution time 
+for each instruction no longer existed; neither execution time nor MIPS, therefore, could be calculated from the instruction mix and the manual.
 
 Lets look into the Benchmarks 
 
@@ -108,7 +108,7 @@ After adjusting for inflation, price/performance has improved by almost 100 bill
 or about 58% per year. Another way to say it is we’ve seen a factor of 10,000 improvement in cost and a factor of 10,000,000
 improvement in performance.
 
-**THE GROWTH OF EMBEDDED COMPUTING **
+**THE GROWTH OF EMBEDDED COMPUTING**
 
 *The Fact*
 The best-selling processor in the world remains an 8-bit micro controller used in cars, some home appliances, and other simple applications.
