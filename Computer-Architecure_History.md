@@ -10,24 +10,22 @@ What is Average instruction execution time?
 
 Time for each instruction * weight in the mix
  
-Since instruction sets were similar,
-this was a more precise comparison than add times. From average
-instruction execution time, then, it was only a small step to MIPS.
+Since instruction sets were similar,this was a more precise comparison than add times. 
+From average instruction execution time, then, it was only a small step to MIPS.
 MIPS had the virtue of being easy to understand; hence, it grew in
 popularity.
 
 **THE QUEST FOR AN AVERAGE PROGRAM**
 
-As processors were becoming more sophisticated and relied on
-memory hierarchies and pipelining, a single execution time for each instruction no longer existed; neither execution time nor MIPS, therefore, could be calculated from the instruction mix and the manual.
+As processors were becoming more sophisticated and relied on memory hierarchies and pipelining, a single execution time for each instruction no longer existed; neither execution time nor MIPS, therefore, could be calculated from the instruction mix and the manual.
 
 Lets look into the Benchmarks 
 
 
 **MEASURING PERFORMANCE**
+
 Performance Observation
-ENIAC was to be 1000 times faster than the
-Harvard Mark-I
+ENIAC was to be 1000 times faster than the Harvard Mark-I
 IBM Stretch (7030) was to be 100 times
 faster than the fastest computer then in existence.
 The original measure of performance was the time required to
@@ -57,12 +55,12 @@ Figure : some of the Benchmarks and its uses
 
 GOOD TO KNOW ABOUT KERNELS
 
-Kernel 🙂 : Kernels are small, time-
+Kernel  : Kernels are small, time-
 intensive pieces from real programs that are extracted and then
 
 used as benchmarks.
 
-Best examples 😀
+Best examples 
 Livermore Loops and Linpack.
 Livermore Loops consist of a series of 21 small loop fragments.
 Linpack consists of a portion of a linear algebra subroutine package.
@@ -93,7 +91,8 @@ closely match what they might experience on their own programs.
 
 
 *SPEC95* :Added some new integer and floating-point benchmarks, as well as removing some benchmarks that suffered from flaws or had running times that had become too small given the factor of 20 or more performance improvement since the first SPEC release.changed the base computer for normalization to a Sun SPARCStation 10/40, since operating versions of the original base computer were becoming difficult to find!
-SPEC2006 : Most recent SPEC, all floating-point programs in SPEC2006 are new, and for integer programs just two are from SPEC2000, one from SPEC95, none from SPEC92, and one from SPEC89. The sole survivor from SPEC89 is the gcc compiler.
+
+*SPEC2006* : Most recent SPEC, all floating-point programs in SPEC2006 are new, and for integer programs just two are from SPEC2000, one from SPEC95, none from SPEC92, and one from SPEC89. The sole survivor from SPEC89 is the gcc compiler.
 
 In 2008, SPEC provided benchmark sets for graphics, high-performance scientific computing, object-oriented computing, file systems, Web servers and clients, Java,engineering CAD applications, and power.
 
