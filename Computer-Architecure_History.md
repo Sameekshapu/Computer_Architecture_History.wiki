@@ -10,10 +10,9 @@ What is Average instruction execution time?
 
 Time for each instruction * weight in the mix
  
-Since instruction sets were similar,this was a more precise comparison than add times. 
-From average instruction execution time, then, it was only a small step to MIPS.
-MIPS had the virtue of being easy to understand; hence, it grew in
-popularity.
+* Since instruction sets were similar,this was a more precise comparison than add times. 
+* From average instruction execution time, then, it was only a small step to MIPS.
+* MIPS had the virtue of being easy to understand; hence, it grew in popularity.
 
 **THE QUEST FOR AN AVERAGE PROGRAM**
 
@@ -25,11 +24,9 @@ Lets look into the Benchmarks
 **MEASURING PERFORMANCE**
 
 Performance Observation
-ENIAC was to be 1000 times faster than the Harvard Mark-I
-IBM Stretch (7030) was to be 100 times
-faster than the fastest computer then in existence.
-The original measure of performance was the time required to
-perform an individual operation, such as addition.
+* ENIAC was to be 1000 times faster than the Harvard Mark-I
+* IBM Stretch (7030) was to be 100 time faster than the fastest computer then in existence.
+* The original measure of performance was the time required to perform an individual operation, such as addition.
 
 
 What is Average instruction execution time?
@@ -66,11 +63,10 @@ Livermore Loops consist of a series of 21 small loop fragments.
 Linpack consists of a portion of a linear algebra subroutine package.
 
 Why Kernels ? 
-Kernels isolates the performance of individual features of a computer and to explain the reasons for differences in
-the performance of real programs.
-
-Because scientific applications often use small pieces of code that execute for a long time,
-characterizing performance with kernels is most popular in this application class.
+* Kernels isolates the performance of individual features of a computer and to explain the reasons for differences in
+  the performance of real programs.
+* Because scientific applications often use small pieces of code that execute for a long time,
+  characterizing performance with kernels is most popular in this application class.
 
 
 **PERFORMANCE EVALUATION**
@@ -80,9 +76,9 @@ Packard, DEC, MIPS, and Sun.
 
 **HISTORY OF SPEC**
 
-*SPEC89* : Contained six floating-point
-benchmarks but only four integer benchmarks. 
-Calculating a single summary measurement using the geometric mean of execution times normalized to a VAX-11/780 meant that this measure favored computers with strong floating-point performance.
+*SPEC89* : Contained six floating-point benchmarks but only four integer benchmarks. 
+Calculating a single summary measurement using the geometric mean of execution times normalized to a VAX-11/780 meant that this measure
+favored computers with strong floating-point performance.
 
 *SPEC92* : dropped matrix300, and
 provided separate means (SPEC INT and SPECFP) for integer and floating-point programs. In addition, the SPECbase measure, which
@@ -110,10 +106,11 @@ improvement in performance.
 **THE GROWTH OF EMBEDDED COMPUTING**
 
 *The Fact*
-The best-selling processor in the world remains an 8-bit micro controller used in cars, some home appliances, and other simple applications.
-For many years, the dominant use of embedded processors was for industrial control applications, and although this use continued to grow, the processors tended to be very cheap and the performance relatively low.
 
-To evaluate performance, the embedded community was inspired by SPEC to create the Embedded Microprocessor Benchmark Consortium (EEMBC). Started in 1997, it consists of a collection of kernels organized into suites that address different portions of the embedded industry. They announced the second generation of these benchmarks in 2007.
+* The best-selling processor in the world remains an 8-bit micro controller used in cars, some home appliances, and other simple applications.
+* For many years, the dominant use of embedded processors was for industrial control applications, and although this use continued to grow,    the processors tended to be very cheap and the performance relatively low.
+* To evaluate performance, the embedded community was inspired by SPEC to create the Embedded Microprocessor Benchmark Consortium (EEMBC). 
+* Started in 1997, it consists of a collection of kernels organized into suites that address different portions of the embedded industry. They  announced the second generation of these benchmarks in 2007.
 
 
 
